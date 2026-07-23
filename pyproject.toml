@@ -1,0 +1,5 @@
+[project]
+name = "timer_lib"
+version = "1"
+authors = [{ name = "ItzSmugg" }]
+description = "timer_lib"
